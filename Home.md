@@ -6,7 +6,7 @@
 
    3.1 [命令参数](https://github.com/JasinChen/x265-command-editor/wiki/%E5%91%BD%E4%BB%A4%E5%8F%82%E6%95%B0)
 
-   3.2 导出批处理文件
+   3.2 [导出批处理文件](https://github.com/JasinChen/x265-command-editor/wiki/%E5%AF%BC%E5%87%BA%E6%89%B9%E5%A4%84%E7%90%86%E6%96%87%E4%BB%B6)
 
    3.3 查看视频信息
 
