@@ -8,7 +8,7 @@
 
    3.2 [导出批处理文件](https://github.com/JasinChen/x265-command-editor/wiki/%E5%AF%BC%E5%87%BA%E6%89%B9%E5%A4%84%E7%90%86%E6%96%87%E4%BB%B6)
 
-   3.3 查看视频信息
+   3.3 [查看视频信息](https://github.com/JasinChen/x265-command-editor/wiki/%E6%9F%A5%E7%9C%8B%E8%A7%86%E9%A2%91%E4%BF%A1%E6%81%AF)
 
    3.4 编码视频
 
