@@ -1,4 +1,4 @@
-1 关于本程序
+1 [关于本程序](https://github.com/JasinChen/x265-command-editor/wiki/%E5%85%B3%E4%BA%8E%E6%9C%AC%E7%A8%8B%E5%BA%8F)
 2 系统要求
 3 功能
    3.1 命令参数
