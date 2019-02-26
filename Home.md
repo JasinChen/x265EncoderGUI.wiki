@@ -4,7 +4,7 @@
 
 3 功能
 
-   3.1 命令参数
+   3.1 [命令参数](https://github.com/JasinChen/x265-command-editor/wiki/%E5%91%BD%E4%BB%A4%E5%8F%82%E6%95%B0)
 
    3.2 导出批处理文件
 
