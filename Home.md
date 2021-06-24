@@ -10,9 +10,9 @@ x265 CLI参数编辑，保存，导出bat命令
 
 x265参数信息可参考https://x265.readthedocs.io/en/release_3.5/cli.html
 
-[具体信息](https://github.com/JasinChen/x265-command-editor/wiki/%E5%91%BD%E4%BB%A4%E5%8F%82%E6%95%B0)
-
 # 媒体信息浏览，导出vpy文件及avs文件
+
+[文档链接](https://github.com/JasinChen/x265-command-editor/wiki/%E5%AA%92%E4%BD%93%E4%BF%A1%E6%81%AF)
 
 调用MediaInfo以浏览媒体信息，并根据模板导出vpy文件及avs文件
 
