@@ -1,15 +1,15 @@
 将x265所有参数制作成GUI程序。
 
 功能包括：
-#1 x265 CLI参数编辑，保存，导出bat命令
+# x265 CLI参数编辑，保存，导出bat命令
 x265参数信息可参考https://x265.readthedocs.io/en/release_3.5/cli.html
 [具体信息](https://github.com/JasinChen/x265-command-editor/wiki/%E5%91%BD%E4%BB%A4%E5%8F%82%E6%95%B0)
 
-#2 媒体信息浏览，导出vpy文件及avs文件
+# 媒体信息浏览，导出vpy文件及avs文件
 调用MediaInfo以浏览媒体信息，并根据模板导出vpy文件及avs文件
 
-#3 GetNative工具（移植自https://github.com/Infiziert90/getnative，作者Infiziert90）
+# GetNative工具（移植自https://github.com/Infiziert90/getnative，作者Infiziert90）
 可以分析视频或图片，通过缩放找出该媒体由多少分辨率拉升而得
 
-#4 视频编码
+#  视频编码
 内置vapoursynth, avisynth+，可对vpy及avs文件进行x265视频编码，同时支持媒体文件及命令行(bat)作为输入源
