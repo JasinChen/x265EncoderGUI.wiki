@@ -18,7 +18,9 @@ x265参数信息可参考https://x265.readthedocs.io/en/release_3.5/cli.html
 
 # GetNative工具
 
-移植自https://github.com/Infiziert90/getnative，作者Infiziert90
+移植自https://github.com/Infiziert90/getnative
+
+作者Infiziert90
 
 可以分析视频或图片，通过缩放找出该媒体由多少分辨率拉升而得
 
