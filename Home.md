@@ -28,4 +28,6 @@ x265参数信息可参考https://x265.readthedocs.io/en/release_3.5/cli.html
 
 #  视频编码
 
+[文档链接](https://github.com/JasinChen/x265-command-editor/wiki/%E7%BC%96%E7%A0%81%E8%A7%86%E9%A2%91)
+
 内置vapoursynth, avisynth+，可对vpy及avs文件进行x265视频编码，同时支持媒体文件及命令行(bat)作为输入源
