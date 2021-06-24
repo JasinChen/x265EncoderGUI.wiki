@@ -18,6 +18,8 @@ x265参数信息可参考https://x265.readthedocs.io/en/release_3.5/cli.html
 
 # GetNative工具
 
+[文档链接](https://github.com/JasinChen/x265-command-editor/wiki/GetNative)
+
 移植自https://github.com/Infiziert90/getnative
 
 作者Infiziert90
